@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and trained model artifacts
+datasets/
+data/
+weights/
+runs/
+*.pt
+*.onnx
+
+# Local configuration
+.env
